@@ -1,0 +1,6 @@
+{
+  "name": "VisiTrack AI",
+  "description": "A client-side real-time object detection and tracking sandbox implementing high-performance neural networks (SSD) and Kalman-based SORT tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

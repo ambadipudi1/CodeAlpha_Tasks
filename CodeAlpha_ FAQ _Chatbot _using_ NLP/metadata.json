@@ -1,0 +1,6 @@
+{
+  "name": "FAQ Chatbot",
+  "description": "An interactive FAQ Chatbot dashboard that demonstrates natural language processing (NLP) text preprocessing, tokenization, stopword cleaning, vector modeling, and cosine similarity matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
